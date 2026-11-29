@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-banner.gif" alt="Sri Pon Rama S" width="850" />
+  <img src="assets/hero-banner.jpg" alt="Sri Pon Rama S" width="850" />
 </p>
 
 <p align="center">
@@ -18,10 +18,6 @@
 <div align="center"><img src="assets/headings/about-me.svg" alt="About Me" height="36"></div>
 
 <p>I like turning rough ideas into software that people can actually use. I care less about clever code and more about code that the next person can read, run and change without needing me in the room.</p>
-
-<p align="center">
-  <img src="assets/stacking-cards.svg" alt="How I Work, What I Am Improving, What I Value - Stacking Cards" width="100%" />
-</p>
 
 <table width="100%">
   <tr>
