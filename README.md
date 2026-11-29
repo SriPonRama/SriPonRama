@@ -2,8 +2,6 @@
   <img src="assets/hero-banner.jpg" alt="Sri Pon Rama S" width="850" />
 </p>
 
-<h1 align="center"><font color="#B79BCB">Sri Pon Rama S</font></h1>
-
 <p align="center">
   <strong>AI &amp; Data Science Student</strong><br>
   <sub><strong>BUILDING SYSTEMS. SOLVING PROBLEMS. LEARNING BY DOING.</strong></sub>
