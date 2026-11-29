@@ -1,13 +1,19 @@
-<h1 align="center">Sri Pon Rama S</h1>
+<p align="center">
+  <img src="assets/hero-banner.jpg" alt="Sri Pon Rama S" width="850" />
+</p>
+
+<h1 align="center"><font color="#B79BCB">Sri Pon Rama S</font></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=1F6FEB&center=true&vCenter=true&width=560&height=30&lines=AI+%26+Data+Science+Undergraduate;Full-Stack+MERN+Developer;Computer+Vision+with+OpenCV;Docker+%26+Kubernetes+Learner;Hackathon+Finalist+-+InnoHack+2K26" alt="Typing SVG" />
+  <strong>AI &amp; Data Science Student</strong><br>
+  <sub><strong>BUILDING SYSTEMS. SOLVING PROBLEMS. LEARNING BY DOING.</strong></sub>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sri-pon-rama-s-bb6199343/"><img src="https://img.shields.io/badge/LINKEDIN-LET%27S_CONNECT-0A66C2?style=for-the-badge&labelColor=555555" alt="LinkedIn"></a>
   <a href="https://github.com/SriPonRama"><img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub"></a>
   <a href="mailto:sriponrama.s2024aids@sece.ac.in"><img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email"></a>
+  <a href="https://leetcode.com/u/SriPonRama/"><img src="https://img.shields.io/badge/LEETCODE-VIEW_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=555555" alt="LeetCode"></a>
   <a href="https://portfolio-mu-ivory-3lpw66tm6h.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-181717?style=for-the-badge&logo=vercel&logoColor=white&labelColor=555555" alt="Portfolio"></a>
 </p>
 
